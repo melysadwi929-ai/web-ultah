@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Selamat Ulang Tahun ke-29! 🎂✨</title>
+
+  <!-- Google Fonts: Fredoka (Judul) & Nunito (Isi Pesan) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFF8F0',
+            softpink: '#FFD6E0',
+            peach: '#FFE5D4',
+            gold: '#F6C96B',
+            warmbrown: '#5C4033',
+            rosepink: '#FF8FAB',
+            butter: '#FFF1D0'
+          },
+          fontFamily: {
+            fredoka: ['Fredoka', 'sans-serif'],
+            nunito: ['Nunito', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --cream: #FFF8F0;
+      --soft-pink: #FFD6E0;
+      --peach: #FFE5D4;
+      --gold: #F6C96B;
+      --brown: #5C4033;
+      --rose: #FF8FAB;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(#FFD6E0 1.5px, transparent 1.5px),
+        radial-gradient(#FFE5D4 1.5px, #FFF8F0 1.5px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+      color: var(--brown);
+      font-family: 'Nunito', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Smooth Bouncy & Floating Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-12px) rotate(2deg); }
+    }
+
+    @keyframes wobbleEnvelope {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-3deg) scale(1.02); }
+      40% { transform: rotate(3deg) scale(1.02); }
+      60% { transform: rotate(-2deg) scale(1.01); }
+      80% { transform: rotate(2deg) scale(1.01); }
+    }
+
+    @keyframes bounceGentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes heartPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    @keyframes balloonFloat {
+      0%, 100% { transform: translateY(0px) rotate(-3deg); }
+      50% { transform: translateY(-16px) rotate(3deg); }
+    }
+
+    @keyframes balloonPop {
+      0% { transform: scale(1); opacity: 1; }
+      45% { transform: scale(1.38); opacity: 0.9; }
+      100% { transform: scale(0); opacity: 0; }
+    }
+
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      25% { transform: scale(1.08, 0.94) rotate(2deg); opacity: 1; }
+      50% { transform: scale(0.95, 1.07) rotate(-1deg); opacity: 0.9; }
+      75% { transform: scale(1.05, 0.96) rotate(3deg); opacity: 1; }
+    }
+
+    @keyframes smokeRise {
+      0% { transform: translateY(0) scale(0.6); opacity: 0.85; }
+      50% { transform: translateY(-22px) translateX(6px) scale(1.1); opacity: 0.55; }
+      100% { transform: translateY(-48px) translateX(-5px) scale(1.5); opacity: 0; }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.82) translateY(18px); }
+      70% { opacity: 1; transform: scale(1.03) translateY(-2px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes sparkleFloat {
+      0% { opacity: 1; transform: translateY(0) scale(0.8); }
+      100% { opacity: 0; transform: translateY(-55px) scale(1.2); }
+    }
+
+    @keyframes emojiRainFall {
+      0% {
+        transform: translateY(-60px) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      12% {
+        opacity: 1;
+      }
+      88% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(360deg) scale(1.15);
+        opacity: 0;
+      }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+
+    .animate-wobble {
+      animation: wobbleEnvelope 2.8s ease-in-out infinite;
+    }
+
+    .animate-bounce-gentle {
+      animation: bounceGentle 2.2s ease-in-out infinite;
+    }
+
+    .animate-heart {
+      animation: heartPulse 1.6s ease-in-out infinite;
+    }
+
+    .animate-pop-in {
+      animation: popIn 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .balloon-item {
+      animation: balloonFloat var(--dur, 3.5s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .balloon-item:hover {
+      transform: scale(1.08) translateY(-6px);
+    }
+
+    .balloon-item:active {
+      transform: scale(0.94);
+    }
+
+    .balloon-popped {
+      animation: balloonPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards !important;
+      pointer-events: none;
+    }
+
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flameFlicker 0.85s ease-in-out infinite;
+    }
+
+    .smoke-puff {
+      animation: smokeRise 1.6s ease-out forwards;
+    }
+
+    /* Kawaii Card & Button Styling */
+    .kawaii-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 3.5px solid #5C4033;
+      border-radius: 32px;
+      box-shadow: 0 10px 0 #F6C96B, 0 16px 32px rgba(92, 64, 51, 0.12);
+    }
+
+    .btn-kawaii-primary {
+      background: linear-gradient(180deg, #FF9EB5 0%, #FF7FA0 100%);
+      color: #FFFFFF;
+      border: 3px solid #5C4033;
+      border-radius: 9999px;
+      box-shadow: 0 5px 0 #5C4033;
+      font-family: 'Fredoka', sans-serif;
+      transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .btn-kawaii-primary:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 7px 0 #5C4033;
+    }
+
+    .btn-kawaii-primary:active {
+      transform: translateY(3px) scale(0.98);
+      box-shadow: 0 2px 0 #5C4033;
+    }
+
+    .btn-kawaii-secondary {
+      background: #FFF8F0;
+      color: #5C4033;
+      border: 3px solid #5C4033;
+      border-radius: 9999px;
+      box-shadow: 0 4px 0 #5C4033;
+      font-family: 'Fredoka', sans-serif;
+      transition: left 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.18s ease;
+    }
+
+    .btn-kawaii-gold {
+      background: linear-gradient(180deg, #FFE08A 0%, #F6C96B 100%);
+      color: #5C4033;
+      border: 3px solid #5C4033;
+      border-radius: 9999px;
+      box-shadow: 0 5px 0 #5C4033;
+      font-family: 'Fredoka', sans-serif;
+      transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .btn-kawaii-gold:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 7px 0 #5C4033;
+    }
+
+    .btn-kawaii-gold:active {
+      transform: translateY(3px) scale(0.98);
+      box-shadow: 0 2px 0 #5C4033;
+    }
+
+    /* Polaroid & Scrapbook Styling */
+    .polaroid-card {
+      background: #FFFFFF;
+      border: 3px solid #5C4033;
+      border-radius: 24px;
+      box-shadow: 0 8px 0 #FFD6E0, 0 12px 24px rgba(92, 64, 51, 0.08);
+      position: relative;
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 110px;
+      height: 26px;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(255, 214, 224, 0.88),
+        rgba(255, 214, 224, 0.88) 10px,
+        rgba(246, 201, 107, 0.72) 10px,
+        rgba(246, 201, 107, 0.72) 20px
+      );
+      border-left: 2px dashed rgba(92, 64, 51, 0.25);
+      border-right: 2px dashed rgba(92, 64, 51, 0.25);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+      z-index: 10;
+    }
+
+    /* Envelope Flap Animation */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .envelope-opened .envelope-flap {
+      transform: rotateX(180deg);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF8F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FFD6E0;
+      border-radius: 9999px;
+      border: 2px solid #5C4033;
+    }
+  </style>
+</head>
+<body class="relative selection:bg-softpink selection:text-warmbrown">
+
+  <!-- Full-Screen Confetti Canvas -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- Floating Emoji Rain Container -->
+  <div id="emoji-rain-container" class="fixed inset-0 pointer-events-none z-40 overflow-hidden"></div>
+
+  <!-- Soft Floating Background Balloons -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-65" aria-hidden="true">
+    <svg class="absolute top-8 left-[6%] w-14 h-20 animate-float-slow" viewBox="0 0 60 85">
+      <ellipse cx="30" cy="30" rx="22" ry="26" fill="#FFD6E0" stroke="#5C4033" stroke-width="2.5"/>
+      <path d="M30 56 Q26 68 32 82" fill="none" stroke="#5C4033" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="22" cy="20" rx="4" ry="7" fill="#FFF" opacity="0.7" transform="rotate(-20 22 20)"/>
+    </svg>
+    <svg class="absolute top-24 right-[8%] w-12 h-18 animate-float-slow" style="animation-delay: 1.2s" viewBox="0 0 60 85">
+      <ellipse cx="30" cy="30" rx="22" ry="26" fill="#FFE5D4" stroke="#5C4033" stroke-width="2.5"/>
+      <path d="M30 56 Q34 68 28 82" fill="none" stroke="#5C4033" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="22" cy="20" rx="4" ry="7" fill="#FFF" opacity="0.7" transform="rotate(-20 22 20)"/>
+    </svg>
+    <svg class="absolute bottom-20 left-[10%] w-12 h-18 animate-float-slow" style="animation-delay: 0.7s" viewBox="0 0 60 85">
+      <ellipse cx="30" cy="30" rx="22" ry="26" fill="#F6C96B" stroke="#5C4033" stroke-width="2.5"/>
+      <path d="M30 56 Q25 70 31 82" fill="none" stroke="#5C4033" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="22" cy="20" rx="4" ry="7" fill="#FFF" opacity="0.7" transform="rotate(-20 22 20)"/>
+    </svg>
+    <svg class="absolute bottom-28 right-[7%] w-14 h-20 animate-float-slow" style="animation-delay: 1.8s" viewBox="0 0 60 85">
+      <ellipse cx="30" cy="30" rx="22" ry="26" fill="#FFD6E0" stroke="#5C4033" stroke-width="2.5"/>
+      <path d="M30 56 Q35 68 29 82" fill="none" stroke="#5C4033" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="22" cy="20" rx="4" ry="7" fill="#FFF" opacity="0.7" transform="rotate(-20 22 20)"/>
+    </svg>
+  </div>
+
+  <!-- Floating Music Control Button (Appears in Stage 3+) -->
+  <button
+    id="music-toggle-btn"
+    onclick="toggleMusic()"
+    class="hidden fixed top-4 right-4 z-50 btn-kawaii-gold px-3.5 py-2 flex items-center gap-2 text-sm font-bold shadow-md cursor-pointer"
+    aria-label="Kontrol Musik Latar"
+  >
+    <span id="music-icon" class="text-lg">🎵</span>
+    <span id="music-label" class="hidden sm:inline">Musik: Nyala</span>
+  </button>
+
+  <!-- Warm Hug Toast Notification -->
+  <div
+    id="hug-toast"
+    class="fixed top-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-4"
+  >
+    <div class="bg-white border-3 border-warmbrown rounded-full px-5 py-2.5 shadow-lg flex items-center gap-2 text-sm sm:text-base font-bold text-warmbrown" style="border-width: 3px;">
+      <span class="text-xl animate-bounce">🤗</span>
+      <span id="hug-toast-text">Peluk hangat terkirim untuk Mbak tersayang! 💖</span>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="relative z-10 w-full max-w-xl mx-auto px-4 py-8 sm:py-12 flex flex-col items-center justify-center min-h-screen">
+
+    <!-- ===================================================================== -->
+    <!-- TAHAP 1: VERIFIKASI IDENTITAS LUCU & AMPLOP KEJUTAN                   -->
+    <!-- ===================================================================== -->
+    <section id="stage-1" class="w-full kawaii-card p-6 sm:p-8 text-center animate-pop-in relative overflow-hidden">
+      <!-- Top Cute Pill Badge -->
+      <div class="inline-flex items-center gap-1.5 bg-softpink/80 border-2 border-warmbrown rounded-full px-4 py-1 text-xs sm:text-sm font-bold mb-4">
+        <span>✨</span>
+        <span>Spesial Hari Ini</span>
+        <span>✨</span>
+      </div>
+
+      <!-- Kawaii Chubby Panda & Wobbling Surprise Envelope Illustration -->
+      <div id="envelope-wrapper" class="relative w-56 h-56 sm:w-64 sm:h-64 mx-auto my-2 flex flex-col items-center justify-center animate-wobble">
+        <!-- Floating Cute Hearts around Panda (inspired by sticker 1) -->
+        <svg class="w-full h-full overflow-visible" viewBox="0 0 260 250">
+          <!-- Floating Hearts -->
+          <path class="animate-heart" style="transform-origin: 45px 55px;" d="M45 62 C45 62 33 53 33 45 C33 40 37 37 41 37 C43.5 37 45 39 45 39 C45 39 46.5 37 49 37 C53 37 57 40 57 45 C57 53 45 62 45 62 Z" fill="none" stroke="#FF7FA0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="animate-heart" style="transform-origin: 215px 48px; animation-delay: 0.4s;" d="M215 55 C215 55 203 46 203 38 C203 33 207 30 211 30 C213.5 30 215 32 215 32 C215 32 216.5 30 219 30 C223 30 227 33 227 38 C227 46 215 55 215 55 Z" fill="none" stroke="#FF7FA0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="animate-heart" style="transform-origin: 130px 20px; animation-delay: 0.8s;" d="M130 26 C130 26 121 19 121 13 C121 9.5 124 7 127 7 C128.8 7 130 8.5 130 8.5 C130 8.5 131.2 7 133 7 C136 7 139 9.5 139 13 C139 19 130 26 130 26 Z" fill="none" stroke="#FF7FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Kawaii Panda Sitting Atop Envelope -->
+          <g transform="translate(55, 18)">
+            <!-- Panda Ears -->
+            <circle cx="34" cy="36" r="18" fill="#5C4033"/>
+            <circle cx="116" cy="36" r="18" fill="#5C4033"/>
+            <!-- Panda Head -->
+            <ellipse cx="75" cy="74" rx="52" ry="45" fill="#FFFFFF" stroke="#5C4033" stroke-width="4"/>
+            <!-- Cute Worried/Pleading Eyebrows -->
+            <path d="M46 53 Q54 49 60 53" fill="none" stroke="#5C4033" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M90 53 Q96 49 104 53" fill="none" stroke="#5C4033" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Big Sparkling Eyes -->
+            <circle cx="53" cy="72" r="12.5" fill="#5C4033"/>
+            <circle cx="49" cy="68" r="4" fill="#FFFFFF"/>
+            <circle cx="56" cy="76" r="2" fill="#FFFFFF"/>
+
+            <circle cx="97" cy="72" r="12.5" fill="#5C4033"/>
+            <circle cx="93" cy="68" r="4" fill="#FFFFFF"/>
+            <circle cx="100" cy="76" r="2" fill="#FFFFFF"/>
+
+            <!-- Rosy Blushing Cheeks -->
+            <ellipse cx="36" cy="85" rx="11" ry="7.5" fill="#FFB5C5" opacity="0.85"/>
+            <ellipse cx="114" cy="85" rx="11" ry="7.5" fill="#FFB5C5" opacity="0.85"/>
+            <line x1="32" y1="84" x2="34" y2="87" stroke="#FF7FA0" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="36" y1="84" x2="38" y2="87" stroke="#FF7FA0" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="112" y1="84" x2="114" y2="87" stroke="#FF7FA0" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="116" y1="84" x2="118" y2="87" stroke="#FF7FA0" stroke-width="1.8" stroke-linecap="round"/>
+
+            <!-- Cute Cat-like Mouth -->
+            <path d="M68 83 Q71.5 87 75 83 Q78.5 87 82 83" fill="none" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+            <path d="M71 85 Q75 95 79 85" fill="#FF8FAB" stroke="#5C4033" stroke-width="2.5"/>
+
+            <!-- Chubby Little Paws Resting on Envelope -->
+            <ellipse cx="56" cy="116" rx="12" ry="9" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5"/>
+            <ellipse cx="94" cy="116" rx="12" ry="9" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5"/>
+          </g>
+
+          <!-- Surprise Envelope Box -->
+          <g transform="translate(42, 132)">
+            <!-- Envelope Back -->
+            <rect x="0" y="0" width="176" height="106" rx="16" fill="#FFE5D4" stroke="#5C4033" stroke-width="4"/>
+            <!-- Letter Peeking Inside -->
+            <rect x="16" y="-8" width="144" height="55" rx="10" fill="#FFFDF9" stroke="#5C4033" stroke-width="3"/>
+            <text x="88" y="18" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="700" fill="#FF7FA0">SPECIAL 29th 🎂</text>
+            <!-- Envelope Front Folds -->
+            <path d="M2 10 L88 64 L174 10" fill="none" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M2 100 L66 52 M174 100 L110 52" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+            <!-- Envelope Flap -->
+            <path class="envelope-flap" d="M2 8 Q88 68 174 8 Z" fill="#FFD6E0" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+            <!-- Gold Heart Seal -->
+            <circle cx="88" cy="56" r="16" fill="#F6C96B" stroke="#5C4033" stroke-width="3"/>
+            <path d="M88 63 C88 63 79 56 79 51 C79 48 81.5 46 84 46 C86 46 88 47.8 88 47.8 C88 47.8 90 46 92 46 C94.5 46 97 48 97 51 C97 56 88 63 88 63 Z" fill="#FF7FA0" stroke="#5C4033" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Question Heading -->
+      <h1 class="text-2xl sm:text-3xl font-bold text-warmbrown leading-snug mt-2 mb-2">
+        Sebentar, apa benar hari ini ada yang ulang tahun ke-29? 🤔🎀
+      </h1>
+      <p class="text-sm sm:text-base text-warmbrown/80 font-semibold mb-6">
+        Amplop kejutan ini cuma boleh dibuka oleh orang yang paling spesial hari ini!
+      </p>
+
+      <!-- Playful Button Playground -->
+      <div id="button-arena" class="relative min-h-[120px] sm:min-h-[96px] flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button
+          id="btn-yes"
+          onclick="startStage2()"
+          class="btn-kawaii-primary px-7 py-3.5 text-lg sm:text-xl font-bold cursor-pointer z-20"
+        >
+          Iya, aku! 🎉
+        </button>
+
+        <button
+          id="btn-no"
+          onmouseenter="dodgeNoButton(event)"
+          ontouchstart="dodgeNoButton(event)"
+          onclick="dodgeNoButton(event)"
+          class="btn-kawaii-secondary px-6 py-3 text-base sm:text-lg font-bold cursor-pointer z-20"
+        >
+          Bukan aku 🙈
+        </button>
+      </div>
+
+      <!-- Funny Taunt Subtitle when "Bukan aku" dodges -->
+      <p id="dodge-message" class="text-xs sm:text-sm font-bold text-rosepink h-5 mt-2 transition-opacity duration-200 opacity-0">
+        Eits, gak bisa kabur! Klik yang sebelah dong~ 😜
+      </p>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAHAP 2: MINI-GAME PECAHKAN BALON DOA                                 -->
+    <!-- ===================================================================== -->
+    <section id="stage-2" class="hidden w-full kawaii-card p-6 sm:p-8 text-center animate-pop-in">
+      <!-- Top Cheering Kawaii Panda Character (inspired by sticker 4 with piggy bag) -->
+      <div class="flex flex-col items-center mb-3">
+        <div class="w-28 h-28 sm:w-32 sm:h-32 animate-bounce-gentle">
+          <svg viewBox="0 0 180 180" class="w-full h-full">
+            <!-- Ears -->
+            <circle cx="42" cy="40" r="19" fill="#5C4033"/>
+            <circle cx="138" cy="40" r="19" fill="#5C4033"/>
+            <!-- Body -->
+            <ellipse cx="90" cy="138" rx="34" ry="26" fill="#FFFFFF" stroke="#5C4033" stroke-width="4"/>
+            <!-- Little Feet -->
+            <ellipse cx="72" cy="162" rx="11" ry="7" fill="#5C4033"/>
+            <ellipse cx="108" cy="162" rx="11" ry="7" fill="#5C4033"/>
+            <!-- Head -->
+            <ellipse cx="90" cy="82" rx="58" ry="50" fill="#FFFFFF" stroke="#5C4033" stroke-width="4"/>
+            <!-- Starry Excited Eyes -->
+            <circle cx="64" cy="82" r="12" fill="#5C4033"/>
+            <polygon points="64,74 66,79 71,79 67,82 68,87 64,84 60,87 61,82 57,79 62,79" fill="#FFFFFF"/>
+            <circle cx="116" cy="82" r="12" fill="#5C4033"/>
+            <polygon points="116,74 118,79 123,79 119,82 120,87 116,84 112,87 113,82 109,79 114,79" fill="#FFFFFF"/>
+            <!-- Blush -->
+            <ellipse cx="44" cy="96" rx="12" ry="8" fill="#FFB5C5" opacity="0.85"/>
+            <ellipse cx="136" cy="96" rx="12" ry="8" fill="#FFB5C5" opacity="0.85"/>
+            <!-- Happy Open Mouth -->
+            <path d="M82 92 Q86 96 90 92 Q94 96 98 92" fill="none" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+            <path d="M84 94 Q90 108 96 94 Z" fill="#FF8FAB" stroke="#5C4033" stroke-width="2.5"/>
+            <!-- Cute Crossbody Piggy Bag (inspired by sticker 4!) -->
+            <line x1="58" y1="126" x2="112" y2="152" stroke="#FFB5C5" stroke-width="5"/>
+            <line x1="58" y1="126" x2="112" y2="152" stroke="#5C4033" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <g transform="translate(102, 134)">
+              <rect x="0" y="4" width="26" height="20" rx="9" fill="#FFB5C5" stroke="#5C4033" stroke-width="2.5"/>
+              <polygon points="3,5 7,0 10,5" fill="#FFB5C5" stroke="#5C4033" stroke-width="2"/>
+              <polygon points="16,5 19,0 23,5" fill="#FFB5C5" stroke="#5C4033" stroke-width="2"/>
+              <ellipse cx="13" cy="15" rx="5" ry="3.5" fill="#FF8FAB" stroke="#5C4033" stroke-width="1.5"/>
+              <circle cx="7" cy="11" r="1.5" fill="#5C4033"/>
+              <circle cx="19" cy="11" r="1.5" fill="#5C4033"/>
+            </g>
+          </svg>
+        </div>
+
+        <h2 class="text-xl sm:text-2xl font-bold text-warmbrown mt-1">
+          Pecahkan semua balon doa ini dulu ya untuk membuka kuenya! 🎈✨
+        </h2>
+
+        <!-- Progress Counter Pill -->
+        <div class="mt-2 inline-flex items-center gap-2 bg-butter border-2 border-warmbrown rounded-full px-4 py-1 text-sm font-extrabold">
+          <span>Doa Terkumpul:</span>
+          <span id="balloon-counter" class="text-rosepink text-base">0 / 5</span>
+        </div>
+      </div>
+
+      <!-- 5 Interactive Prayer Balloons Grid -->
+      <div id="balloons-field" class="relative min-h-[280px] sm:min-h-[260px] flex flex-wrap items-center justify-center gap-3 sm:gap-5 py-4 px-2">
+        <!-- Populated by JavaScript for clean burst & pop handling -->
+      </div>
+
+      <p class="text-xs sm:text-sm text-warmbrown/75 font-semibold mt-1">
+        Ketuk atau klik setiap balon sampai meletus! 💥💖
+      </p>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAHAP 3: KUE ULANG TAHUN INTERAKTIF & TIUP LILIN                      -->
+    <!-- ===================================================================== -->
+    <section id="stage-3" class="hidden w-full kawaii-card p-6 sm:p-8 text-center animate-pop-in">
+      <!-- Instruction / Celebratory Message Header -->
+      <div id="cake-header">
+        <span class="inline-block bg-gold/40 border-2 border-warmbrown rounded-full px-4 py-1 text-xs sm:text-sm font-bold mb-2">
+          🎂 Make a Wish! 🎂
+        </span>
+        <h2 id="cake-instruction" class="text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+          Buat permohonan terbaikmu, lalu klik lilinnya untuk meniup! 🕯️✨
+        </h2>
+      </div>
+
+      <!-- Celebratory Banner (Revealed after blowing candles) -->
+      <div id="wish-granted-banner" class="hidden animate-pop-in mb-2">
+        <div class="inline-flex items-center gap-2 bg-softpink border-2 border-warmbrown rounded-full px-4 py-1 text-xs sm:text-sm font-bold mb-2">
+          <span>🎉</span>
+          <span>Happy 29th Birthday!</span>
+          <span>🎉</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-rosepink drop-shadow-sm">
+          Yeay! Semoga semua doamu terkabul! 💖✨
+        </h2>
+        <p class="text-sm sm:text-base font-semibold text-warmbrown/85 mt-1">
+          Selamat menapaki usia 29 tahun yang penuh cinta, tawa, dan berkah!
+        </p>
+      </div>
+
+      <!-- Interactive 2-Tier Kawaii Birthday Cake SVG -->
+      <div
+        id="cake-interactive-area"
+        onclick="blowOutCandles()"
+        class="relative w-72 h-72 sm:w-80 sm:h-80 mx-auto my-3 cursor-pointer select-none group"
+        title="Klik untuk meniup lilin!"
+      >
+        <!-- Subtle Glow Behind Candles -->
+        <div id="candle-glow" class="absolute top-6 left-1/2 -translate-x-1/2 w-36 h-24 bg-gold/45 rounded-full blur-xl transition-opacity duration-500"></div>
+
+        <!-- Smoke Container (Populated on blow) -->
+        <div id="smoke-container" class="absolute top-4 left-1/2 -translate-x-1/2 w-32 h-20 pointer-events-none"></div>
+
+        <svg viewBox="0 0 320 310" class="w-full h-full overflow-visible transition-transform duration-300 group-hover:scale-[1.02]">
+          <!-- Cake Stand / Plate -->
+          <ellipse cx="160" cy="278" rx="135" ry="18" fill="#FFFDF9" stroke="#5C4033" stroke-width="4"/>
+          <path d="M125 278 L118 298 L202 298 L195 278 Z" fill="#F6C96B" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+          <ellipse cx="160" cy="298" rx="54" ry="8" fill="#FFE08A" stroke="#5C4033" stroke-width="3.5"/>
+
+          <!-- Bottom Tier (Soft Pink & Cream) -->
+          <rect x="52" y="192" width="216" height="82" rx="22" fill="#FFD6E0" stroke="#5C4033" stroke-width="4"/>
+          <!-- Bottom Tier Cream Drip Frosting -->
+          <path d="M52 212 Q52 192 74 192 L246 192 Q268 192 268 212 L268 222 Q256 234 244 220 Q232 238 218 220 Q204 235 190 220 Q176 238 160 220 Q144 238 130 220 Q116 235 102 220 Q88 238 74 220 Q62 234 52 222 Z" fill="#FFFDF9" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+
+          <!-- Decorative Gold Pearls on Bottom Base -->
+          <g fill="#F6C96B" stroke="#5C4033" stroke-width="2">
+            <circle cx="68" cy="270" r="6"/>
+            <circle cx="86" cy="272" r="6"/>
+            <circle cx="104" cy="273" r="6"/>
+            <circle cx="122" cy="274" r="6"/>
+            <circle cx="141" cy="274" r="6"/>
+            <circle cx="160" cy="274" r="6"/>
+            <circle cx="179" cy="274" r="6"/>
+            <circle cx="198" cy="274" r="6"/>
+            <circle cx="216" cy="273" r="6"/>
+            <circle cx="234" cy="272" r="6"/>
+            <circle cx="252" cy="270" r="6"/>
+          </g>
+
+          <!-- Cute Kawaii Face on Bottom Tier -->
+          <circle cx="132" cy="248" r="4.5" fill="#5C4033"/>
+          <circle cx="188" cy="248" r="4.5" fill="#5C4033"/>
+          <ellipse cx="118" cy="253" rx="7" ry="4.5" fill="#FF8FAB" opacity="0.75"/>
+          <ellipse cx="202" cy="253" rx="7" ry="4.5" fill="#FF8FAB" opacity="0.75"/>
+          <path d="M153 250 Q160 258 167 250" fill="none" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+
+          <!-- Top Tier (Warm Peach & Pink Frosting) -->
+          <rect x="86" y="122" width="148" height="72" rx="20" fill="#FFE5D4" stroke="#5C4033" stroke-width="4"/>
+          <!-- Top Tier Pink Drip Frosting -->
+          <path d="M86 140 Q86 122 106 122 L214 122 Q234 122 234 140 L234 148 Q222 160 210 146 Q196 162 184 146 Q172 160 160 146 Q148 160 136 146 Q124 162 110 146 Q98 160 86 148 Z" fill="#FF9EB5" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+
+          <!-- Gold & Pastel Sprinkles on Top Tier -->
+          <rect x="112" y="168" width="10" height="4" rx="2" fill="#F6C96B" transform="rotate(-20 112 168)"/>
+          <rect x="155" y="174" width="10" height="4" rx="2" fill="#FF7FA0" transform="rotate(15 155 174)"/>
+          <rect x="198" y="166" width="10" height="4" rx="2" fill="#F6C96B" transform="rotate(28 198 166)"/>
+          <circle cx="136" cy="176" r="3" fill="#FFF"/>
+          <circle cx="182" cy="175" r="3" fill="#FFF"/>
+
+          <!-- Cute Strawberries on Cake -->
+          <g transform="translate(92, 106)">
+            <path d="M12 6 C4 6 2 16 12 24 C22 16 20 6 12 6 Z" fill="#FF6B8B" stroke="#5C4033" stroke-width="2.5"/>
+            <path d="M7 7 L12 11 L17 7 L14 3 L10 3 Z" fill="#7BC96F" stroke="#5C4033" stroke-width="1.8"/>
+          </g>
+          <g transform="translate(204, 106)">
+            <path d="M12 6 C4 6 2 16 12 24 C22 16 20 6 12 6 Z" fill="#FF6B8B" stroke="#5C4033" stroke-width="2.5"/>
+            <path d="M7 7 L12 11 L17 7 L14 3 L10 3 Z" fill="#7BC96F" stroke="#5C4033" stroke-width="1.8"/>
+          </g>
+
+          <!-- Numeral Candles "2" and "9" -->
+          <!-- Candle Sticks -->
+          <rect x="132" y="102" width="8" height="22" rx="3" fill="#FFF" stroke="#5C4033" stroke-width="2.5"/>
+          <rect x="180" y="102" width="8" height="22" rx="3" fill="#FFF" stroke="#5C4033" stroke-width="2.5"/>
+
+          <!-- Number "2" -->
+          <text x="136" y="103" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="48" font-weight="700" fill="#F6C96B" stroke="#5C4033" stroke-width="3.5" paint-order="stroke">2</text>
+          <!-- Number "9" -->
+          <text x="184" y="103" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="48" font-weight="700" fill="#FF8FAB" stroke="#5C4033" stroke-width="3.5" paint-order="stroke">9</text>
+
+          <!-- Candle Wicks -->
+          <line x1="136" y1="64" x2="136" y2="56" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+          <line x1="184" y1="64" x2="184" y2="56" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+
+          <!-- Flickering Flames Group -->
+          <g id="candle-flames">
+            <!-- Flame 1 (over 2) -->
+            <g class="candle-flame" style="transform-origin: 136px 55px;">
+              <path d="M136 28 C126 40 127 53 136 55 C145 53 146 40 136 28 Z" fill="#FF9F1C" stroke="#5C4033" stroke-width="2"/>
+              <path d="M136 36 C131 43 132 51 136 53 C140 51 141 43 136 36 Z" fill="#FFF3B0"/>
+            </g>
+            <!-- Flame 2 (over 9) -->
+            <g class="candle-flame" style="transform-origin: 184px 55px; animation-delay: 0.25s;">
+              <path d="M184 28 C174 40 175 53 184 55 C193 53 194 40 184 28 Z" fill="#FF9F1C" stroke="#5C4033" stroke-width="2"/>
+              <path d="M184 36 C179 43 180 51 184 53 C188 51 189 43 184 36 Z" fill="#FFF3B0"/>
+            </g>
+          </g>
+        </svg>
+
+        <!-- Tap Hint Badge -->
+        <div id="tap-candle-hint" class="mt-1 inline-flex items-center gap-1.5 bg-white border-2 border-warmbrown rounded-full px-4 py-1 text-xs font-bold shadow-sm animate-bounce">
+          <span>👆</span>
+          <span>Ketuk lilin "29" untuk meniup!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAHAP 4: KARTU UCAPAN KELUARGA & PELUK VIRTUAL                        -->
+    <!-- ===================================================================== -->
+    <section id="stage-4" class="hidden w-full mt-6 space-y-6 animate-pop-in">
+      <div class="kawaii-card p-5 sm:p-7">
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+          <span class="inline-block bg-peach border-2 border-warmbrown rounded-full px-4 py-1 text-xs sm:text-sm font-bold mb-2">
+            💌 Kartu Ucapan Spesial Keluarga
+          </span>
+          <h3 class="text-xl sm:text-2xl font-bold text-warmbrown">
+            Pesan Cinta dari Orang-Orang Tersayang 🥰
+          </h3>
+        </div>
+
+        <!-- Tabs Switcher -->
+        <div class="flex items-center justify-center gap-2 sm:gap-3 mb-6">
+          <button
+            id="tab-parents"
+            onclick="selectCard(0)"
+            class="flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-softpink shadow-[0_4px_0_#5C4033]"
+            style="border-width: 3px;"
+          >
+            👨‍👩‍👧 Ayah & Ibu
+          </button>
+          <button
+            id="tab-siblings"
+            onclick="selectCard(1)"
+            class="flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-cream opacity-80 hover:opacity-100"
+            style="border-width: 3px;"
+          >
+            👯‍♀️ Adik-Adik Comel
+          </button>
+        </div>
+
+        <!-- Carousel / Polaroid Cards Container (Supports Swipe & Click) -->
+        <div id="cards-carousel" class="relative touch-pan-y">
+
+          <!-- KARTU 1: AYAH & IBU -->
+          <article id="card-0" class="polaroid-card p-5 sm:p-6 pt-7">
+            <div class="washi-tape"></div>
+
+            <!-- Polaroid Photo Frame with Cute Winking Panda Sticker (inspired by sticker 2) -->
+            <div class="bg-cream border-2 border-warmbrown/30 rounded-2xl p-3 mb-4 flex items-center justify-between gap-3">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 bg-white rounded-xl border-2 border-warmbrown flex items-center justify-center p-1 shadow-sm">
+                <!-- Cute Winking Heart Panda SVG -->
+                <svg viewBox="0 0 150 150" class="w-full h-full">
+                  <path d="M124 34 C124 34 114 26 114 19 C114 15 117 12 121 12 C123 12 124 14 124 14 C124 14 125 12 127 12 C131 12 134 15 134 19 C134 26 124 34 124 34 Z" fill="#FF7FA0"/>
+                  <path d="M24 115 C24 115 15 108 15 102 C15 98 18 96 21 96 C23 96 24 97.5 24 97.5 C24 97.5 25 96 27 96 C30 96 33 98 33 102 C33 108 24 115 24 115 Z" fill="#FF7FA0"/>
+                  <!-- Ears -->
+                  <circle cx="36" cy="36" r="15" fill="#5C4033"/>
+                  <circle cx="106" cy="28" r="15" fill="#5C4033"/>
+                  <!-- Head -->
+                  <ellipse cx="72" cy="74" rx="48" ry="43" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5"/>
+                  <!-- Left Eye & Right Wink -->
+                  <circle cx="52" cy="72" r="7" fill="#5C4033"/>
+                  <path d="M96 66 L86 72 L96 78" fill="none" stroke="#5C4033" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- Cheeks -->
+                  <ellipse cx="38" cy="84" rx="10" ry="7" fill="#FFB5C5" opacity="0.85"/>
+                  <ellipse cx="104" cy="82" rx="10" ry="7" fill="#FFB5C5" opacity="0.85"/>
+                  <!-- Happy Mouth -->
+                  <path d="M64 78 Q68 82 72 78 Q76 82 80 78" fill="none" stroke="#5C4033" stroke-width="2.8" stroke-linecap="round"/>
+                  <path d="M67 80 Q72 93 77 80 Z" fill="#FF8FAB" stroke="#5C4033" stroke-width="2.2"/>
+                  <!-- Cute Paw Raised -->
+                  <path d="M96 118 L104 88 Q110 80 116 88 L114 122" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="flex-1 text-left">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-rosepink">Dari Orang Tua Tercinta</span>
+                <h4 class="font-heading text-lg sm:text-xl font-bold text-warmbrown">Ayah & Ibu 💖</h4>
+                <p class="text-xs text-warmbrown/70 font-semibold">Untuk Putri Sulung Kebanggaan Kami</p>
+              </div>
+
+              <!-- Optional Edit Toggle Button -->
+              <button
+                onclick="toggleEditCard(0)"
+                class="p-2 rounded-full bg-butter border-2 border-warmbrown text-xs font-bold hover:bg-gold transition cursor-pointer shrink-0"
+                title="Edit teks ucapan"
+              >
+                ✏️
+              </button>
+            </div>
+
+            <!-- Message Body -->
+            <p id="card-text-0" class="text-sm sm:text-base leading-relaxed font-semibold text-warmbrown text-left bg-cream/60 p-4 rounded-2xl border border-warmbrown/15">
+              Barakallah fii umrik, putri sulung Ayah dan Ibu. Di usia 29 tahun ini, semoga Allah selalu melimpahkan keberkahan di setiap langkahmu, baik dalam keluarga kecilmu maupun dalam kariermu. Terima kasih sudah selalu menjadi anak pertama yang membanggakan dan panutan untuk adik-adikmu. Sehat dan bahagia selalu, Nak.
+            </p>
+
+            <!-- Polaroid Footer Caption -->
+            <div class="mt-4 flex items-center justify-between text-xs font-bold text-warmbrown/70">
+              <span>📅 Edisi Ulang Tahun ke-29</span>
+              <button onclick="selectCard(1)" class="text-rosepink hover:underline cursor-pointer">
+                Baca kartu Adik-Adik →
+              </button>
+            </div>
+          </article>
+
+          <!-- KARTU 2: ADIK-ADIK -->
+          <article id="card-1" class="hidden polaroid-card p-5 sm:p-6 pt-7">
+            <div class="washi-tape" style="transform: translateX(-50%) rotate(2deg);"></div>
+
+            <!-- Polaroid Photo Frame with Cute Cat Blowing Hearts Sticker (inspired by sticker 3) -->
+            <div class="bg-cream border-2 border-warmbrown/30 rounded-2xl p-3 mb-4 flex items-center justify-between gap-3">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 bg-white rounded-xl border-2 border-warmbrown flex items-center justify-center p-1 shadow-sm">
+                <!-- Cute Kawaii Cat Blowing Kisses SVG -->
+                <svg viewBox="0 0 150 150" class="w-full h-full">
+                  <!-- Floating Kiss Hearts -->
+                  <path d="M26 42 C26 42 16 34 16 27 C16 23 19 20 23 20 C25 20 26 22 26 22 C26 22 27 20 29 20 C33 20 36 23 36 27 C36 34 26 42 26 42 Z" fill="#FF6B5B"/>
+                  <path d="M20 66 C20 66 12 60 12 54 C12 51 14.5 49 17.5 49 C19 49 20 50.5 20 50.5 C20 50.5 21 49 22.5 49 C25.5 49 28 51 28 54 C28 60 20 66 20 66 Z" fill="#FF6B5B"/>
+                  <!-- Cat Ears -->
+                  <polygon points="36,52 38,24 62,38" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+                  <polygon points="41,47 42,31 55,39" fill="#FFB5C5"/>
+                  <polygon points="118,56 128,28 100,40" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5" stroke-linejoin="round"/>
+                  <polygon points="114,50 121,34 105,41" fill="#FFB5C5"/>
+                  <!-- Cat Head -->
+                  <ellipse cx="78" cy="76" rx="48" ry="42" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5"/>
+                  <!-- Eyes -->
+                  <circle cx="52" cy="74" r="6.5" fill="#5C4033"/>
+                  <circle cx="88" cy="78" r="6.5" fill="#5C4033"/>
+                  <!-- Cheeks -->
+                  <ellipse cx="40" cy="84" rx="9" ry="6" fill="#FFB5C5" opacity="0.8"/>
+                  <ellipse cx="102" cy="88" rx="9" ry="6" fill="#FFB5C5" opacity="0.8"/>
+                  <!-- Kissing "3" Lips -->
+                  <path d="M66 74 Q72 74 68 79 Q73 83 66 84" fill="none" stroke="#5C4033" stroke-width="3" stroke-linecap="round"/>
+                  <!-- Little Paw Blowing Kiss -->
+                  <path d="M46 124 L42 96 Q48 86 58 96 L64 124" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5" stroke-linecap="round"/>
+                  <!-- Heart on Cheek -->
+                  <path d="M36 86 C36 86 27 79 27 73 C27 69.5 30 67 33 67 C34.8 67 36 68.5 36 68.5 C36 68.5 37.2 67 39 67 C42 67 45 69.5 45 73 C45 79 36 86 36 86 Z" fill="#FF6B5B"/>
+                </svg>
+              </div>
+
+              <div class="flex-1 text-left">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-rosepink">Dari Kedua Adikmu</span>
+                <h4 class="font-heading text-lg sm:text-xl font-bold text-warmbrown">Adik-Adik Comel 🐾</h4>
+                <p class="text-xs text-warmbrown/70 font-semibold">Untuk Mbak Tersayang & Terkeren</p>
+              </div>
+
+              <!-- Optional Edit Toggle Button -->
+              <button
+                onclick="toggleEditCard(1)"
+                class="p-2 rounded-full bg-butter border-2 border-warmbrown text-xs font-bold hover:bg-gold transition cursor-pointer shrink-0"
+                title="Edit teks ucapan"
+              >
+                ✏️
+              </button>
+            </div>
+
+            <!-- Message Body -->
+            <p id="card-text-1" class="text-sm sm:text-base leading-relaxed font-semibold text-warmbrown text-left bg-cream/60 p-4 rounded-2xl border border-warmbrown/15">
+              Happy birthday yang ke-29, Mbak! Doa terbaik dari adik-adik comel ni buat Mbak, semoga tahun ini penuh dengan hal-hal baik, kariernya makin naik, rezekinya lancar terus, dan rumah tangganya makin harmonis serta bahagia. Semoga semua harapan Mbak segera terwujud. Sehat-sehat terus ya, Mbak!
+            </p>
+
+            <!-- Polaroid Footer Caption -->
+            <div class="mt-4 flex items-center justify-between text-xs font-bold text-warmbrown/70">
+              <button onclick="selectCard(0)" class="text-rosepink hover:underline cursor-pointer">
+                ← Kembali ke kartu Ayah & Ibu
+              </button>
+              <span>💕 Love you, Mbak!</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Pagination Dots -->
+        <div class="flex items-center justify-center gap-2 mt-4">
+          <button id="dot-0" onclick="selectCard(0)" class="w-3 h-3 rounded-full bg-rosepink border-2 border-warmbrown transition-all cursor-pointer" aria-label="Kartu 1"></button>
+          <button id="dot-1" onclick="selectCard(1)" class="w-3 h-3 rounded-full bg-cream border-2 border-warmbrown transition-all cursor-pointer" aria-label="Kartu 2"></button>
+        </div>
+      </div>
+
+      <!-- Virtual Hug Interactive Button Section -->
+      <div class="kawaii-card p-6 text-center bg-gradient-to-b from-white to-peach/45">
+        <!-- Cute Happy Panda with Sparkly Heart Eyes (inspired by sticker 5) -->
+        <div class="w-24 h-24 mx-auto mb-2 animate-bounce-gentle">
+          <svg viewBox="0 0 150 150" class="w-full h-full">
+            <circle cx="34" cy="36" r="16" fill="#5C4033"/>
+            <circle cx="116" cy="36" r="16" fill="#5C4033"/>
+            <ellipse cx="75" cy="76" rx="52" ry="45" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.8"/>
+            <!-- Heart Eyes -->
+            <circle cx="52" cy="76" r="10" fill="#5C4033"/>
+            <path d="M52 79 C52 79 47 75 47 72 C47 70 48.5 69 50 69 C51 69 52 70 52 70 C52 70 53 69 54 69 C55.5 69 57 70 57 72 C57 75 52 79 52 79 Z" fill="#FFFFFF"/>
+            <circle cx="98" cy="76" r="10" fill="#5C4033"/>
+            <path d="M98 79 C98 79 93 75 93 72 C93 70 94.5 69 96 69 C97 69 98 70 98 70 C98 70 99 69 100 69 C101.5 69 103 70 103 72 C103 75 98 79 98 79 Z" fill="#FFFFFF"/>
+            <!-- Cheeks -->
+            <ellipse cx="36" cy="88" rx="11" ry="7.5" fill="#FFB5C5" opacity="0.85"/>
+            <ellipse cx="114" cy="88" rx="11" ry="7.5" fill="#FFB5C5" opacity="0.85"/>
+            <!-- Happy Mouth -->
+            <path d="M68 85 Q71.5 89 75 85 Q78.5 89 82 85" fill="none" stroke="#5C4033" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M70 87 Q75 99 80 87 Z" fill="#FF8FAB" stroke="#5C4033" stroke-width="2.2"/>
+            <!-- Raised Chubby Paw -->
+            <path d="M40 126 L38 102 Q46 92 56 102 L58 126" fill="#FFFFFF" stroke="#5C4033" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <p class="text-sm sm:text-base font-bold text-warmbrown mb-4">
+          Butuh pelukan hangat di hari spesialmu? Tekan tombol di bawah ini sepuasnya!
+        </p>
+
+        <button
+          onclick="sendVirtualHug()"
+          class="btn-kawaii-primary w-full sm:w-auto px-8 py-4 text-lg sm:text-xl font-bold cursor-pointer inline-flex items-center justify-center gap-2"
+        >
+          <span>Kirim Peluk Virtual 🤗</span>
+        </button>
+
+        <p id="hug-counter-label" class="text-xs font-extrabold text-warmbrown/70 mt-3">
+          Peluk virtual terkirim: <span id="hug-count" class="text-rosepink">0</span>x 💖
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // 1. WEB AUDIO API SYNTHESIZER (Pop Sound, Chime & Happy Birthday Music Box)
+    // =========================================================================
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let musicLoopTimeout = null;
+    let activeOscillators = [];
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    // Soft Kawaii Balloon Pop Sound
+    function playPopSound() {
+      try {
+        initAudio();
+        const now = audioCtx.currentTime;
+
+        // Bubble pop pitch drop
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(540, now);
+        osc.frequency.exponentialRampToValueAtTime(140, now + 0.11);
+
+        gain.gain.setValueAtTime(0.28, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.13);
+
+        // Sparkle high chime overtone
+        const chime = audioCtx.createOscillator();
+        const chimeGain = audioCtx.createGain();
+        chime.type = 'triangle';
+        chime.frequency.setValueAtTime(880, now + 0.03);
+        chime.frequency.exponentialRampToValueAtTime(1320, now + 0.18);
+
+        chimeGain.gain.setValueAtTime(0.14, now + 0.03);
+        chimeGain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+
+        chime.connect(chimeGain);
+        chimeGain.connect(audioCtx.destination);
+        chime.start(now + 0.03);
+        chime.stop(now + 0.21);
+      } catch (e) {
+        // Ignore audio errors if blocked
+      }
+    }
+
+    // Soft Breath / Whoosh Sound when blowing candle
+    function playBlowSound() {
+      try {
+        initAudio();
+        const bufferSize = audioCtx.sampleRate * 0.45;
+        const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.15));
+        }
+
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(650, audioCtx.currentTime);
+
+        const gain = audioCtx.createGain();
+        gain.gain.setValueAtTime(0.25, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.44);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+        noise.start();
+      } catch (e) {}
+    }
+
+    // Warm Hug Chime
+    function playHugChime() {
+      try {
+        initAudio();
+        const notes = [523.25, 659.25, 783.99, 1046.5]; // C5, E5, G5, C6
+        notes.forEach((freq, idx) => {
+          const now = audioCtx.currentTime + idx * 0.065;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.36);
+        });
+      } catch (e) {}
+    }
+
+    // Music Box Melody: "Happy Birthday to You"
+    const happyBirthdayMelody = [
+      // Happy birth-day to you
+      { freq: 392.00, dur: 0.35 }, { freq: 392.00, dur: 0.25 },
+      { freq: 440.00, dur: 0.60 }, { freq: 392.00, dur: 0.60 },
+      { freq: 523.25, dur: 0.60 }, { freq: 493.88, dur: 1.10 },
+      // Happy birth-day to you
+      { freq: 392.00, dur: 0.35 }, { freq: 392.00, dur: 0.25 },
+      { freq: 440.00, dur: 0.60 }, { freq: 392.00, dur: 0.60 },
+      { freq: 587.33, dur: 0.60 }, { freq: 523.25, dur: 1.10 },
+      // Happy birth-day dear Mbak...
+      { freq: 392.00, dur: 0.35 }, { freq: 392.00, dur: 0.25 },
+      { freq: 783.99, dur: 0.60 }, { freq: 659.25, dur: 0.60 },
+      { freq: 523.25, dur: 0.60 }, { freq: 493.88, dur: 0.60 }, { freq: 440.00, dur: 1.00 },
+      // Happy birth-day to you!
+      { freq: 698.46, dur: 0.35 }, { freq: 698.46, dur: 0.25 },
+      { freq: 659.25, dur: 0.60 }, { freq: 523.25, dur: 0.60 },
+      { freq: 587.33, dur: 0.60 }, { freq: 523.25, dur: 1.30 }
+    ];
+
+    function playHappyBirthdayLoop() {
+      if (!isMusicPlaying) return;
+      initAudio();
+
+      let timeOffset = 0.05;
+      happyBirthdayMelody.forEach((note) => {
+        const startTime = audioCtx.currentTime + timeOffset;
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        // Music-box bell tone
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(note.freq, startTime);
+
+        overtone.type = 'triangle';
+        overtone.frequency.setValueAtTime(note.freq * 2, startTime);
+
+        const overtoneGain = audioCtx.createGain();
+        overtoneGain.gain.setValueAtTime(0.03, startTime);
+        overtoneGain.gain.exponentialRampToValueAtTime(0.0001, startTime + note.dur * 0.8);
+
+        gain.gain.setValueAtTime(0.001, startTime);
+        gain.gain.linearRampToValueAtTime(0.16, startTime + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0008, startTime + note.dur * 1.15);
+
+        osc.connect(gain);
+        overtone.connect(overtoneGain);
+        overtoneGain.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(startTime);
+        osc.stop(startTime + note.dur * 1.2);
+        overtone.start(startTime);
+        overtone.stop(startTime + note.dur * 1.2);
+
+        activeOscillators.push(osc, overtone);
+        timeOffset += note.dur;
+      });
+
+      musicLoopTimeout = setTimeout(() => {
+        if (isMusicPlaying) playHappyBirthdayLoop();
+      }, (timeOffset + 0.6) * 1000);
+    }
+
+    function stopHappyBirthdayMusic() {
+      isMusicPlaying = false;
+      clearTimeout(musicLoopTimeout);
+      activeOscillators.forEach((osc) => {
+        try { osc.stop(); } catch (e) {}
+      });
+      activeOscillators = [];
+    }
+
+    function toggleMusic() {
+      const icon = document.getElementById('music-icon');
+      const label = document.getElementById('music-label');
+      if (isMusicPlaying) {
+        stopHappyBirthdayMusic();
+        icon.textContent = '🔇';
+        label.textContent = 'Musik: Mati';
+      } else {
+        isMusicPlaying = true;
+        playHappyBirthdayLoop();
+        icon.textContent = '🎵';
+        label.textContent = 'Musik: Nyala';
+      }
+    }
+
+    // =========================================================================
+    // 2. TAHAP 1: TOMBOL JAHIL "BUKAN AKU" & TRANSISI AMPLOP
+    // =========================================================================
+    const dodgeTexts = [
+      'Eits, gak bisa kabur! Klik yang sebelah dong~ 😜',
+      'Masa sih bukan? Jangan bohong ah~ 🙈',
+      'Wlee, tombolnya lari! Klik "Iya, aku!" 🎉',
+      'Ketahuan! Hari ini kan ulang tahunmu ke-29! 💖',
+      'Gak kena~ Ayo buka amplop kejutannya! ✨'
+    ];
+    let dodgeCount = 0;
+
+    function dodgeNoButton(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const btnNo = document.getElementById('btn-no');
+      const arena = document.getElementById('button-arena');
+      const msg = document.getElementById('dodge-message');
+
+      const arenaRect = arena.getBoundingClientRect();
+      const btnRect = btnNo.getBoundingClientRect();
+
+      // Calculate safe bounded offsets inside the card's button arena
+      const maxX = Math.max(40, (arenaRect.width - btnRect.width) / 2);
+      const maxY = 38;
+
+      const randomX = (Math.random() * 2 - 1) * maxX;
+      const randomY = (Math.random() * 2 - 1) * maxY;
+      const randomRotate = (Math.random() * 20 - 10).toFixed(1);
+
+      btnNo.style.transform = `translate(${randomX}px, ${randomY}px) rotate(${randomRotate}deg)`;
+
+      // Show cute playful message
+      msg.textContent = dodgeTexts[dodgeCount % dodgeTexts.length];
+      msg.classList.remove('opacity-0');
+      dodgeCount++;
+    }
+
+    function startStage2() {
+      initAudio();
+      playPopSound();
+
+      // Open envelope flap animation first
+      const envelopeWrapper = document.getElementById('envelope-wrapper');
+      envelopeWrapper.classList.add('envelope-opened');
+
+      setTimeout(() => {
+        document.getElementById('stage-1').classList.add('hidden');
+        const stage2 = document.getElementById('stage-2');
+        stage2.classList.remove('hidden');
+        renderPrayerBalloons();
+      }, 450);
+    }
+
+    // =========================================================================
+    // 3. TAHAP 2: MINI-GAME PECAHKAN 5 BALON DOA
+    // =========================================================================
+    const prayerBalloonsData = [
+      { id: 0, label: 'Sehat', bg: '#FFD6E0', shine: '#FFF', emoji: '🌿' },
+      { id: 1, label: 'Bahagia', bg: '#F6C96B', shine: '#FFF9E6', emoji: '☀️' },
+      { id: 2, label: 'Sukses', bg: '#FFE5D4', shine: '#FFF', emoji: '🚀' },
+      { id: 3, label: 'Rezeki Lancar', bg: '#CDEAC0', shine: '#FFF', emoji: '💫' },
+      { id: 4, label: 'Harmonis', bg: '#E2D4FF', shine: '#FFF', emoji: '💞' }
+    ];
+    let poppedCount = 0;
+
+    function renderPrayerBalloons() {
+      const field = document.getElementById('balloons-field');
+      field.innerHTML = '';
+
+      prayerBalloonsData.forEach((b, index) => {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'balloon-item relative flex flex-col items-center';
+        wrapper.style.setProperty('--dur', `${3.1 + (index % 3) * 0.45}s`);
+        wrapper.style.setProperty('--delay', `${index * 0.25}s`);
+        wrapper.onclick = () => popBalloon(wrapper, b);
+
+        wrapper.innerHTML = `
+          <div class="relative w-24 h-28 sm:w-28 sm:h-32 flex items-center justify-center">
+            <svg viewBox="0 0 110 135" class="w-full h-full overflow-visible drop-shadow-sm">
+              <!-- Balloon String -->
+              <path d="M55 98 Q48 114 57 132" fill="none" stroke="#5C4033" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Balloon Knot -->
+              <polygon points="50,98 60,98 55,91" fill="${b.bg}" stroke="#5C4033" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- Balloon Body -->
+              <ellipse cx="55" cy="48" rx="44" ry="46" fill="${b.bg}" stroke="#5C4033" stroke-width="3.5"/>
+              <!-- Cute Highlight -->
+              <ellipse cx="36" cy="28" rx="7" ry="12" fill="${b.shine}" opacity="0.7" transform="rotate(-22 36 28)"/>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center pb-5 px-2 text-center pointer-events-none">
+              <span class="text-base sm:text-lg leading-none mb-0.5">${b.emoji}</span>
+              <span class="font-heading font-bold text-xs sm:text-sm text-warmbrown leading-tight">${b.label}</span>
+            </div>
+          </div>
+        `;
+
+        field.appendChild(wrapper);
+      });
+    }
+
+    function popBalloon(element, balloonObj) {
+      if (element.classList.contains('balloon-popped')) return;
+
+      playPopSound();
+      element.classList.add('balloon-popped');
+      poppedCount++;
+
+      // Update counter
+      document.getElementById('balloon-counter').textContent = `${poppedCount} / 5`;
+
+      // Floating sparkle prayer text feedback
+      const sparkle = document.createElement('div');
+      sparkle.className = 'absolute inset-0 flex items-center justify-center pointer-events-none font-heading font-bold text-rosepink text-sm sm:text-base whitespace-nowrap';
+      sparkle.style.animation = 'sparkleFloat 0.9s ease-out forwards';
+      sparkle.textContent = `✨ Aamiin (${balloonObj.label})!`;
+      element.parentElement.appendChild(sparkle);
+      setTimeout(() => sparkle.remove(), 950);
+
+      // Check if all 5 balloons are popped
+      if (poppedCount >= prayerBalloonsData.length) {
+        setTimeout(() => {
+          document.getElementById('stage-2').classList.add('hidden');
+          const stage3 = document.getElementById('stage-3');
+          stage3.classList.remove('hidden');
+        }, 750);
+      }
+    }
+
+    // =========================================================================
+    // 4. TAHAP 3: TIUP LILIN KUE, CONFETTI CANVAS & MUSIK HAPPY BIRTHDAY
+    // =========================================================================
+    let candlesBlown = false;
+
+    function blowOutCandles() {
+      if (candlesBlown) return;
+      candlesBlown = true;
+
+      playBlowSound();
+
+      // Extinguish flames & glow
+      const flames = document.getElementById('candle-flames');
+      const glow = document.getElementById('candle-glow');
+      const hint = document.getElementById('tap-candle-hint');
+
+      flames.style.transition = 'opacity 0.25s ease, transform 0.25s ease';
+      flames.style.opacity = '0';
+      glow.style.opacity = '0';
+      hint.classList.add('hidden');
+
+      // Spawn wispy smoke puffs above both candles ("2" and "9")
+      const smokeContainer = document.getElementById('smoke-container');
+      [34, 86].forEach((leftPx) => {
+        for (let i = 0; i < 3; i++) {
+          setTimeout(() => {
+            const puff = document.createElement('div');
+            puff.className = 'smoke-puff absolute rounded-full bg-gray-300/80 blur-[1px]';
+            puff.style.width = `${12 + i * 4}px`;
+            puff.style.height = `${12 + i * 4}px`;
+            puff.style.left = `${leftPx}px`;
+            puff.style.top = '18px';
+            smokeContainer.appendChild(puff);
+            setTimeout(() => puff.remove(), 1700);
+          }, i * 180);
+        }
+      });
+
+      // Swap instruction with celebratory message
+      document.getElementById('cake-header').classList.add('hidden');
+      document.getElementById('wish-granted-banner').classList.remove('hidden');
+
+      // Trigger Confetti Burst!
+      launchConfetti();
+
+      // Start Happy Birthday Music Box & Show Toggle Button
+      const musicBtn = document.getElementById('music-toggle-btn');
+      musicBtn.classList.remove('hidden');
+      isMusicPlaying = true;
+      playHappyBirthdayLoop();
+
+      // Smoothly reveal Stage 4 (Family Greeting Cards & Virtual Hug)
+      setTimeout(() => {
+        const stage4 = document.getElementById('stage-4');
+        stage4.classList.remove('hidden');
+        stage4.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 950);
+    }
+
+    // HTML5 Canvas Confetti Animation
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const colors = ['#FF8FAB', '#FFD6E0', '#F6C96B', '#FFE5D4', '#A0E7E5', '#B4F8C8'];
+      const particles = [];
+
+      for (let i = 0; i < 150; i++) {
+        particles.push({
+          x: canvas.width * 0.5 + (Math.random() - 0.5) * 160,
+          y: canvas.height * 0.42,
+          vx: (Math.random() - 0.5) * 16,
+          vy: (Math.random() - 1.15) * 15,
+          size: Math.random() * 9 + 5,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rotation: Math.random() * 360,
+          rotSpeed: (Math.random() - 0.5) * 12,
+          shape: Math.random() > 0.4 ? 'rect' : 'circle'
+        });
+      }
+
+      let frame = 0;
+      function animateConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let active = false;
+
+        particles.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.36; // gravity
+          p.vx *= 0.985;
+          p.rotation += p.rotSpeed;
+
+          if (p.y < canvas.height + 30) {
+            active = true;
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate((p.rotation * Math.PI) / 180);
+            ctx.fillStyle = p.color;
+            if (p.shape === 'rect') {
+              ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+            } else {
+              ctx.beginPath();
+              ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+        });
+
+        frame++;
+        if (active && frame < 260) {
+          requestAnimationFrame(animateConfetti);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+
+      animateConfetti();
+    }
+
+    window.addEventListener('resize', () => {
+      const canvas = document.getElementById('confetti-canvas');
+      if (canvas) {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+    });
+
+    // =========================================================================
+    // 5. TAHAP 4: KARTU UCAPAN KELUARGA (TAB, SWIPE & EDITABLE) + PELUK VIRTUAL
+    // =========================================================================
+    let currentCardIndex = 0;
+
+    function selectCard(index) {
+      currentCardIndex = index;
+      const card0 = document.getElementById('card-0');
+      const card1 = document.getElementById('card-1');
+      const tabParents = document.getElementById('tab-parents');
+      const tabSiblings = document.getElementById('tab-siblings');
+      const dot0 = document.getElementById('dot-0');
+      const dot1 = document.getElementById('dot-1');
+
+      if (index === 0) {
+        card0.classList.remove('hidden');
+        card0.classList.add('animate-pop-in');
+        card1.classList.add('hidden');
+
+        tabParents.className = 'flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-softpink shadow-[0_4px_0_#5C4033]';
+        tabSiblings.className = 'flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-cream opacity-80 hover:opacity-100';
+
+        dot0.classList.replace('bg-cream', 'bg-rosepink');
+        dot1.classList.replace('bg-rosepink', 'bg-cream');
+      } else {
+        card1.classList.remove('hidden');
+        card1.classList.add('animate-pop-in');
+        card0.classList.add('hidden');
+
+        tabSiblings.className = 'flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-softpink shadow-[0_4px_0_#5C4033]';
+        tabParents.className = 'flex-1 py-2.5 px-3 rounded-full border-3 border-warmbrown font-heading font-bold text-sm sm:text-base transition-all cursor-pointer bg-cream opacity-80 hover:opacity-100';
+
+        dot1.classList.replace('bg-cream', 'bg-rosepink');
+        dot0.classList.replace('bg-rosepink', 'bg-cream');
+      }
+    }
+
+    // Touch Swipe Support for Scrapbook Carousel on Mobile
+    let touchStartX = 0;
+    const carouselEl = document.getElementById('cards-carousel');
+    carouselEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    carouselEl.addEventListener('touchend', (e) => {
+      const touchEndX = e.changedTouches[0].screenX;
+      const diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > 45) {
+        if (diff > 0 && currentCardIndex === 0) selectCard(1);
+        else if (diff < 0 && currentCardIndex === 1) selectCard(0);
+      }
+    }, { passive: true });
+
+    // Toggle Inline Editing on Greeting Cards
+    function toggleEditCard(index) {
+      const textEl = document.getElementById(`card-text-${index}`);
+      const isEditing = textEl.getAttribute('contenteditable') === 'true';
+
+      if (!isEditing) {
+        textEl.setAttribute('contenteditable', 'true');
+        textEl.classList.add('ring-2', 'ring-rosepink', 'bg-white');
+        textEl.focus();
+        showHugToast('Mode edit aktif! Ketik langsung pada teks ucapan ✏️');
+      } else {
+        textEl.setAttribute('contenteditable', 'false');
+        textEl.classList.remove('ring-2', 'ring-rosepink', 'bg-white');
+        showHugToast('Perubahan teks ucapan tersimpan! 💖');
+      }
+    }
+
+    // Virtual Hug Emoji Rain & Toast
+    let hugCounter = 0;
+    let toastTimeout = null;
+    const hugMessages = [
+      'Peluk hangat dari Ayah, Ibu & Adik-Adik! 🤗💖',
+      'Peluk erat ulang tahun ke-29 untuk Mbak! 🥰✨',
+      'Bubu & Dudu ikut memeluk Mbak! 🐼💕',
+      'Semoga hari ini penuh kehangatan & tawa! 🧸🌸'
+    ];
+
+    function sendVirtualHug() {
+      hugCounter++;
+      document.getElementById('hug-count').textContent = hugCounter;
+      playHugChime();
+
+      showHugToast(hugMessages[(hugCounter - 1) % hugMessages.length]);
+
+      const container = document.getElementById('emoji-rain-container');
+      const emojis = ['🤗', '💖', '🥰', '💕', '🧸', '✨', '🌸', '💗'];
+
+      for (let i = 0; i < 24; i++) {
+        const span = document.createElement('span');
+        span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        span.style.position = 'absolute';
+        span.style.left = `${Math.random() * 94 + 2}%`;
+        span.style.top = '-40px';
+        span.style.fontSize = `${Math.random() * 18 + 22}px`;
+        span.style.animation = `emojiRainFall ${Math.random() * 1.4 + 1.8}s ease-in forwards`;
+        span.style.animationDelay = `${Math.random() * 0.45}s`;
+        container.appendChild(span);
+
+        setTimeout(() => span.remove(), 3600);
+      }
+    }
+
+    function showHugToast(message) {
+      const toast = document.getElementById('hug-toast');
+      const toastText = document.getElementById('hug-toast-text');
+      toastText.textContent = message;
+
+      toast.classList.remove('opacity-0', '-translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', '-translate-y-4');
+      }, 2600);
+    }
+  </script>
+</body>
+</html>
